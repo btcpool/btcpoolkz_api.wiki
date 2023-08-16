@@ -7,7 +7,5 @@ API return the following json object, success when status=OK. message is error d
   "status": "OK"
 }`
 
-
-
 For GET requests，the request parameter should be placed in the url.
 
